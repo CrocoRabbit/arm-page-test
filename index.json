@@ -1,12 +1,12 @@
 {
   "index": 1,
   "app": {
-    "versionCode": 2000090,
+    "versionCode": 2000091,
     "versionName": "2.0.0-alpha35-pagetest",
     "catalogue": 1,
-    "file": "app/ARM-2.0.0-alpha35-pagetest-2000090.apk",
-    "bytes": 20039124,
-    "sha256": "033d30181e8ce9312b964fb56d5ca4045e0575eabfcff24ce4621f5cd32ed17c"
+    "file": "app/ARM-2.0.0-alpha35-pagetest-2000091.apk",
+    "bytes": 20039118,
+    "sha256": "8f077c121db6331068dee6633b95c9afaef56ba0ae6bcfe12d8fc4b7ee419869"
   },
   "games": []
 }
