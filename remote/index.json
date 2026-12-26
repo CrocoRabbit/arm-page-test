@@ -1,0 +1,12 @@
+{
+  "index": 1,
+  "app": {
+    "versionCode": 2000036,
+    "versionName": "2.0.0-alpha36-remote",
+    "catalogue": 1,
+    "file": "app/ARM-2.0.0-alpha36-remote-2000036.apk",
+    "bytes": 20063118,
+    "sha256": "236864498ddb3b3135285446d19f8f1e84f06033b754f77af5bd1f5cbede7875"
+  },
+  "games": []
+}
