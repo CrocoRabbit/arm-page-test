@@ -1,12 +1,12 @@
 {
   "index": 1,
   "app": {
-    "versionCode": 2000036,
-    "versionName": "2.0.0-alpha36",
+    "versionCode": 2003700,
+    "versionName": "2.0.0-alpha37",
     "catalogue": 1,
-    "file": "app/ARM-2.0.0-alpha36-2000036.apk",
-    "bytes": 20190051,
-    "sha256": "43e1baddb3b5e43decf8fe273cc015cf0b388d9d8f75c1bd06ad0cbf4ac41ab5"
+    "file": "app/ARM-2.0.0-alpha37.apk",
+    "bytes": 20280579,
+    "sha256": "b8607f11a30443c1f37cb0cf34b0c2b1a060228ede6f23b189f2f183d3888302"
   },
   "games": []
 }
